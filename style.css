@@ -1,0 +1,100 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    margin: 0;
+    }
+.container {
+    background: linear-gradient(135deg, #1A1F49, #9face6);
+    padding: 80px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 350px;
+}
+.heading{
+    margin: 0 0 0 25px;
+    color: #fff;
+}
+h1 {
+    font-size: 60px;
+    margin: 20px 0 0;
+    color: #fff;
+}
+.btn {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+button {
+    margin: 0 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #fff;
+}
+
+.increment {
+    background: #4caf50;
+    }
+.increment:hover {
+    background: #43a047;
+}
+.decrement {
+    background: #f44336;
+}
+.decrement:hover {
+    background: #e53935;
+}
+.reset {
+    background: #2196f3;
+}
+.reset:hover {
+    background: #1e88e5;
+}
+/* For tablets (width below 768px) */
+@media (max-width: 768px) {
+  .container {
+    width: 80%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+}
+
+/* For mobile (width below 480px) */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .btn-group {
+    flex-direction: column; /* buttons ek line me na aake neeche neeche */
+  }
+
+  button {
+    margin: 8px 0;
+    font-size: 14px;
+    padding: 10px;
+  }
+}
